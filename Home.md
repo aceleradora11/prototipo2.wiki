@@ -1,6 +1,5 @@
 Maven`Maven`
-`<dependency>`
-    `<groupId>com.netflix.hystrix</groupId>`
+`<dependency>` `<groupId>com.netflix.hystrix</groupId>`
     `<artifactId>hystrix-core</artifactId>`
     `<version>x.y.z</version>`
 `</dependency>`
