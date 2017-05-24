@@ -1,4 +1,4 @@
-
+[http://mundoestranho.abril.com.br/cotidiano/como-surgiu-a-maquiagem/](http://mundoestranho.abril.com.br/cotidiano/como-surgiu-a-maquiagem/)
 No Egito antigo, tanto homens quanto mulheres preenchiam as palpebras com kohl, uma pasta obtida do mineral malaquita misturado com carvão e cinzas. O objetivo era proteger os olhos, considerados “espelhos da alma”, contra espíritos malignos. Especialistas acreditam que essa é não apenas a origem da sombra mas também da própria maquiagem
 
 LÁPIS DE OLHO: O lápis do olho também vem do kohl. O formato em bastão foi um modo de obter traços mais delineados. Na Idade Média, o hábito foi abandonado porque a Igreja o considerava uma forma de vaidade. Mas o kohl existe até hoje, em versão aprimorada. “É o chamado kajal, muito usado por indianos e árabes”, explica o maquiador Marcus Martinelli
