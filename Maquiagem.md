@@ -12,4 +12,4 @@ RÍMEL: Foi o perfumista francês Eugene Rimmel, no século 19, que lançou a pr
 BATOM: Na Roma antiga, uma pasta gordurosa à base de cevada, chifre de veado, mel e salitre era usada como proteção para os lábios. “Os egípcios aplicavam pigmentos extraídos de algas, iodo e bromo manitol, que eram tóxicos”, diz Martinelli. A moda de pintar a boca se tornou mais difundida (e segura) no século 17, com pomadas coloridas que viriam a originar o batom
 
 ESMALTE: Os egípcios também foram os pioneiros do esmalte, pintando as unhas com extratos de plantas. Mas foi na China do século 14 que surgiu a primeira mistura química para esse fim. “Era feita de goma-arábica, clara de ovo, gelatina e cera de abelha. As cores escuras eram usadas pelas pessoas de classe alta, e as claras pela população mais pobre”, explica Martinelli
-![](http://https://abrilmundoestranho.files.wordpress.com/2016/08/53334987865be23059000303maquiagem.jpeg?quality=70&strip=all&strip=info)# ## 
+![](https://abrilmundoestranho.files.wordpress.com/2016/08/53334987865be23059000303maquiagem.jpeg?quality=70&strip=all&strip=info)
